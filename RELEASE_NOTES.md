@@ -1,6 +1,6 @@
 # RELEASE NOTES
 
-10 July 2026 - Apache Newtmgr v1.15.0
+17 December 2026 - Apache Newtmgr v1.16.0
 
 Newt Manager (newtmgr) is the application tool that enables a user to
 communicate with and manage remote devices running the Mynewt OS.
